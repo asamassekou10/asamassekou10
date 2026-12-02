@@ -1,32 +1,111 @@
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=asamassekou10"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=asamassekou10&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-room?username=asamassekou10&mode=dark&v=2026-11-11" width="100%" alt="Alhassane Samassekou's pixel studio" />
-</picture></a>
+<div align="center">
+  <img src="./assets/ai-security-command-center.png" alt="Cinematic AI security command center with a luminous shield" width="100%" />
+</div>
 
-<sub>The window shows the weather in Houston right now. The monitor scrolls my latest commits; the shelf holds a book for each language I write.</sub>
+<div align="center">
+  <h1>Alhassane Samassekou</h1>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=31D7FF&center=true&vCenter=true&width=720&lines=Full-Stack+AI+Engineer;Founder+of+ship-safe;Securing+the+AI-agent+lifecycle;Building+local-first%2C+open-source+security+tools" alt="Animated introduction" />
+  </a>
+</div>
 
-<a href="https://github.com/asamassekou10">GitHub</a> · <a href="https://www.shipsafe.sh">Website</a> · <a href="https://x.com/asamassekou10">X</a>
+<p align="center">
+  <a href="https://github.com/asamassekou10?tab=followers"><img src="https://img.shields.io/github/followers/asamassekou10?style=for-the-badge&logo=github&label=Follow&color=111827&labelColor=31D7FF" alt="GitHub followers" /></a>
+  <a href="https://github.com/asamassekou10?tab=repositories"><img src="https://img.shields.io/badge/Public_repositories-22-8B5CF6?style=for-the-badge&logo=github" alt="22 public repositories" /></a>
+  <a href="https://www.gitskins.com"><img src="https://img.shields.io/badge/Building-GitSkins-34D399?style=for-the-badge&logo=vercel&logoColor=white" alt="Building GitSkins" /></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-about?username=asamassekou10&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/studio-about?username=asamassekou10&mode=dark&v=2026-11-11" width="100%" alt="About Alhassane Samassekou: Full-Stack AI Engineer | Founder of ship-safe · Building local-first, open-source security tools for the AI agent lifecycle" />
-</picture>
+<p align="center">
+  I build practical security infrastructure for the new AI software supply chain—tools that help teams test agents, inspect AI-written code, and ship with evidence instead of hope.
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-hud?username=asamassekou10&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-hud?username=asamassekou10&mode=dark&v=2026-11-11" width="100%" alt="Commits, pull requests, stars and best streak" />
-</picture>
+<div align="center">
+  <img src="./assets/ascii-portrait.svg?v=19" alt="Animated ASCII graduation portrait of Alhassane Samassekou tipping his cap" width="460" />
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-header?username=asamassekou10&title=%3E+Projects&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pixel-header?username=asamassekou10&title=%3E+Projects&mode=dark&v=2026-11-11" width="100%" alt="Projects" />
-</picture>
+---
 
-<a href="https://github.com/asamassekou10/ship-safe"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=asamassekou10&i=0&r=ship-safe&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=asamassekou10&i=0&r=ship-safe&mode=dark&v=2026-11-11" width="49%" alt="ship-safe: The independent security agent for AI-written software. Finds issues, investigates whether they are real, and shows you the evidence. Deterministic core, no API key needed, JSON and SARIF output." /></picture></a> <a href="https://github.com/asamassekou10/AgentChaos"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-card?username=asamassekou10&i=1&r=AgentChaos&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pixel-card?username=asamassekou10&i=1&r=AgentChaos&mode=dark&v=2026-11-11" width="49%" alt="AgentChaos: Safely attack your AI agent before someone else does. Local-first security testing CLI that injects controlled attacks into agent tool responses and verifies security boundaries." /></picture></a>
+## The mission
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/studio-log?username=asamassekou10&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/studio-log?username=asamassekou10&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
-</picture>
+AI agents are becoming software collaborators. Their output needs the same rigor as any other production dependency.
 
-<sub>Pixel Studio · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=asamassekou10">GitSkins</a></sub>
+I’m building a local-first security stack that helps developers move from generated code to verified software:
+
+<div align="center">
+  <img src="./assets/security-lifecycle.svg" alt="Generate, attack-test, scan, investigate, and ship safely" width="100%" />
+</div>
+
+## What I’m building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/asamassekou10/ship-safe">🛡️ ship-safe</a></h3>
+      <p>The independent security agent for AI-written software. It finds issues, investigates whether they are real, and shows the evidence.</p>
+      <p><strong>Why it matters:</strong> deterministic core, local-first operation, no API key required, and automation-ready JSON and SARIF output.</p>
+      <a href="https://github.com/asamassekou10/ship-safe"><img src="https://img.shields.io/github/stars/asamassekou10/ship-safe?style=flat-square&color=31D7FF" alt="ship-safe stars" /></a>
+      <a href="https://github.com/asamassekou10/ship-safe"><img src="https://img.shields.io/github/last-commit/asamassekou10/ship-safe?style=flat-square&color=34D399" alt="ship-safe last commit" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/asamassekou10/AgentChaos">⚡ AgentChaos</a></h3>
+      <p>Safely attack your AI agent before someone else does. A controlled security-testing CLI for adversarial tool responses.</p>
+      <p><strong>Why it matters:</strong> validates trust boundaries, reveals unsafe agent behavior, and makes security failures reproducible.</p>
+      <a href="https://github.com/asamassekou10/AgentChaos"><img src="https://img.shields.io/github/stars/asamassekou10/AgentChaos?style=flat-square&color=8B5CF6" alt="AgentChaos stars" /></a>
+      <a href="https://github.com/asamassekou10/AgentChaos"><img src="https://img.shields.io/github/last-commit/asamassekou10/AgentChaos?style=flat-square&color=34D399" alt="AgentChaos last commit" /></a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://github.com/asamassekou10/ship-safe"><b>Try ship-safe</b></a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/asamassekou10/AgentChaos"><b>Attack-test an agent</b></a>
+  &nbsp;•&nbsp;
+  <a href="https://www.gitskins.com"><b>Explore GitSkins</b></a>
+</div>
+
+## Technology arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,fastapi,postgres,prisma,docker,git,github,linux,vercel&perline=7" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Prisma, Docker, Git, GitHub, Linux, and Vercel" />
+</div>
+
+<br />
+
+<table align="center">
+  <tr>
+    <td><strong>AI systems</strong></td>
+    <td>Agent workflows · evaluation · safety boundaries · grounded generation</td>
+  </tr>
+  <tr>
+    <td><strong>Product engineering</strong></td>
+    <td>TypeScript · Next.js · React · Node.js · Python</td>
+  </tr>
+  <tr>
+    <td><strong>Security tooling</strong></td>
+    <td>Static analysis · adversarial testing · SARIF · CI automation</td>
+  </tr>
+  <tr>
+    <td><strong>Infrastructure</strong></td>
+    <td>PostgreSQL · Prisma · Docker · GitHub Actions · Vercel</td>
+  </tr>
+</table>
+
+## Open-source signal
+
+<div align="center">
+  <img src="./assets/open-source-signal.svg" alt="Open-source signal: 891 stars, 22 repositories, 123 forks, and 50 followers" width="100%" />
+</div>
+
+## Let’s build safer AI software
+
+I’m interested in collaborating with founders, security engineers, AI infrastructure teams, and open-source maintainers working on the hard problems around agent trust and AI-generated code.
+
+<p align="center">
+  <a href="https://github.com/asamassekou10"><img src="https://img.shields.io/badge/GitHub-Follow_my_work-111827?style=for-the-badge&logo=github" alt="Follow on GitHub" /></a>
+  <a href="https://www.gitskins.com"><img src="https://img.shields.io/badge/GitSkins-See_what_I’m_building-31D7FF?style=for-the-badge&logo=vercel&logoColor=050816" alt="Visit GitSkins" /></a>
+</p>
+
+<div align="center">
+  <img src="./assets/footer-signal.svg" alt="Build boldly. Test adversarially. Ship safely." width="100%" />
+</div>
